@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>STB // INTERNAL CHAT // [OFF-THE-RECORD]</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="login" class="login-container">
+    <div class="login-box">
+        <div class="glitch">ВНУТРЕННИЙ КАНАЛ STABILIS</div>
+        <div class="sub">Доступ только для авторизованных сотрудников. Введите пароль.</div>
+        <input type="password" id="passwordInput" placeholder="ПАРОЛЬ">
+        <button id="loginBtn">ВОЙТИ</button>
+        <div id="loginError" class="error"></div>
+    </div>
+</div>
+
+<div id="chat" style="display: none;">
+    <div class="header">
+        <div class="glitch">STB // INTERNAL LOG // НЕОФИЦИАЛЬНЫЙ КАНАЛ СВЯЗИ</div>
+        <div class="sub">Ответственность за разглашение информации лежит на сотруднике. Руководство не одобряет.</div>
+    </div>
+    <div class="messages" id="messages">
+        <!-- Сообщения будут загружены из отдельного файла или вставлены здесь -->
+    </div>
+    <div class="footer">
+        <span class="blink">⚫ ONLINE</span> | Последнее обновление: <span id="updateDate"></span> | Ваш IP зафиксирован.
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script src="chatlog.js"></script>
+</body>
+</html>
